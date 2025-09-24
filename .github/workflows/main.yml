@@ -1,0 +1,14 @@
+name: Schedule
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+
+jobs:
+  run-script:
+    runs-on: Ubuntu-latest
+
+    steps:
+       - name: Print Massege
+         run: echo"schedule workflow"
+    
